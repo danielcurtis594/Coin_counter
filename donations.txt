@@ -1,0 +1,7 @@
+name: aaa,amount donated: 18000,accuracy percentage: 0.10416666666666667,       
+ -----------------------------
+,name: bbb,amount donated: 18000,accuracy percentage: 0.0,
+ -----------------------------
+,name: ccc,amount donated: 6000,accuracy percentage: 0.0,
+ -----------------------------
+,name: Glarnich,amount donated: 2100,accuracy percentage: 0.6666666666666667
